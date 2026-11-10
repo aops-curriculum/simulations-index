@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-01T01:35:38.166Z",
+  "generatedAt": "2026-11-09T23:18:56.719Z",
   "courses": [
     {
       "id": "175",
@@ -1476,7 +1476,7 @@
       "courseId": "539",
       "screenshotUrl": "https://aops-curriculum.github.io/539_Middle_School_Physics_1/screenshots/Light_building_mirror_car.png",
       "dateCreated": "2026-06-24T14:59:17-04:00",
-      "dateModified": "2026-07-17T02:16:50-04:00"
+      "dateModified": "2026-11-09T18:18:06-05:00"
     },
     {
       "url": "539_Middle_School_Physics_1/Sound/wave_speed_fit.html",
