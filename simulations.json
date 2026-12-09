@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-27T18:30:22.658Z",
+  "generatedAt": "2026-12-09T20:59:44.061Z",
   "courses": [
     {
       "id": "175",
@@ -1777,6 +1777,16 @@
       "screenshotUrl": "screenshots/544_Middle_School_Science_Contests_04_Celestial_Bodies_Solar_System_Wanderers_index.png",
       "dateCreated": "2025-07-01T15:23:25-07:00",
       "dateModified": "2025-07-01T16:33:38-07:00"
+    },
+    {
+      "url": "544_Middle_School_Science_Contests/08_Dynamic_Planet/glacier_race.html",
+      "pagesUrl": "https://aops-curriculum.github.io/544_Middle_School_Science_Contests/08_Dynamic_Planet/glacier_race.html",
+      "title": "Glacier Race",
+      "description": "Race a glacier down a valley through a yearly game of snowfall, packing into ice, downhill flow, and summer melt. Students see how climate and the ice balance decide whether a glacier reaches the sea.",
+      "courseId": "544",
+      "screenshotUrl": null,
+      "dateCreated": "2026-12-09T15:57:11-05:00",
+      "dateModified": "2026-12-09T15:57:11-05:00"
     }
   ]
 }
