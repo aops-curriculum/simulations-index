@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T21:44:39.006Z",
+  "generatedAt": "2026-12-11T04:44:32.508Z",
   "courses": [
     {
       "id": "175",
@@ -1786,7 +1786,7 @@
       "courseId": "544",
       "screenshotUrl": null,
       "dateCreated": "2026-12-09T15:57:11-05:00",
-      "dateModified": "2026-12-09T15:57:11-05:00"
+      "dateModified": "2026-12-10T23:32:57-05:00"
     },
     {
       "url": "544_Middle_School_Science_Contests/08_Dynamic_Planet/glacier_race_review/index.html",
@@ -1796,7 +1796,7 @@
       "courseId": "544",
       "screenshotUrl": null,
       "dateCreated": "2026-12-10T16:03:38-05:00",
-      "dateModified": "2026-12-10T16:03:38-05:00"
+      "dateModified": "2026-12-10T23:32:57-05:00"
     }
   ]
 }
