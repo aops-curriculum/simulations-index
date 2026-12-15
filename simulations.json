@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T05:44:37.174Z",
+  "generatedAt": "2026-12-15T15:02:16.942Z",
   "courses": [
     {
       "id": "175",
@@ -1707,6 +1707,16 @@
       "screenshotUrl": "screenshots/540_Middle_School_Physics_2_rub_plastics.png",
       "dateCreated": "2026-09-10T16:58:07-04:00",
       "dateModified": "2026-10-30T12:33:53-04:00"
+    },
+    {
+      "url": "540_Middle_School_Physics_2/spring_force_sim.html",
+      "pagesUrl": "https://aops-curriculum.github.io/540_Middle_School_Physics_2/spring_force_sim.html",
+      "title": "Spring Forces",
+      "description": "Drag masses on a spring and watch the restoring force grow with stretch, then compare how stiffer springs change that force.",
+      "courseId": "540",
+      "screenshotUrl": null,
+      "dateCreated": "2026-12-14T12:15:07-08:00",
+      "dateModified": "2026-12-14T12:15:07-08:00"
     },
     {
       "url": "540_Middle_School_Physics_2/spring_scale.html",
