@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T15:02:16.942Z",
+  "generatedAt": "2026-12-16T18:44:42.600Z",
   "courses": [
     {
       "id": "175",
@@ -1677,6 +1677,16 @@
       "screenshotUrl": null,
       "dateCreated": "2026-11-18T14:01:52-05:00",
       "dateModified": "2026-11-19T15:23:19-05:00"
+    },
+    {
+      "url": "540_Middle_School_Physics_2/ohms_law.html",
+      "pagesUrl": "https://aops-curriculum.github.io/540_Middle_School_Physics_2/ohms_law.html",
+      "title": "Current and Voltage",
+      "description": "Wire batteries, an analog ammeter, and a resistor in series, record voltage and current in a table, then plot current against voltage to see Ohm's law as a straight line.",
+      "courseId": "540",
+      "screenshotUrl": null,
+      "dateCreated": "2026-12-16T12:56:17-05:00",
+      "dateModified": "2026-12-16T12:57:55-05:00"
     },
     {
       "url": "540_Middle_School_Physics_2/position_time_fit.html",
