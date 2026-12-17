@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T18:44:42.600Z",
+  "generatedAt": "2026-12-17T14:45:09.401Z",
   "courses": [
     {
       "id": "175",
@@ -1577,6 +1577,26 @@
       "screenshotUrl": "screenshots/540_Middle_School_Physics_2_cavendish.png",
       "dateCreated": "2026-10-23T16:36:15-07:00",
       "dateModified": "2026-10-23T16:36:15-07:00"
+    },
+    {
+      "url": "540_Middle_School_Physics_2/coil_island.html",
+      "pagesUrl": "https://aops-curriculum.github.io/540_Middle_School_Physics_2/coil_island.html",
+      "title": "Blackout on Coil Island",
+      "description": "Students walk around Coil Island and fix ten fuse boxes by finding the equivalent resistance of series and parallel resistors, or the missing resistor using R = V/I. It practices Ohm's law and circuit rules.",
+      "courseId": "540",
+      "screenshotUrl": null,
+      "dateCreated": "2026-12-17T08:47:40-05:00",
+      "dateModified": "2026-12-17T08:57:00-05:00"
+    },
+    {
+      "url": "540_Middle_School_Physics_2/equivalent_resistance_levels.html",
+      "pagesUrl": "https://aops-curriculum.github.io/540_Middle_School_Physics_2/equivalent_resistance_levels.html",
+      "title": "Equivalent Resistance",
+      "description": "Simulates a resistor network whose equivalent resistance students can check by building series and parallel combinations, then comparing the measured current and voltage against the calculated value. It shows how adding resistors in series raises total resistance while adding them in parallel lowers it.",
+      "courseId": "540",
+      "screenshotUrl": null,
+      "dateCreated": "2026-12-17T08:47:40-05:00",
+      "dateModified": "2026-12-17T08:57:00-05:00"
     },
     {
       "url": "540_Middle_School_Physics_2/fly_stick.html",
