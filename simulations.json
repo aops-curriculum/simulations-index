@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T01:46:59.071Z",
+  "generatedAt": "2026-12-21T14:34:45.781Z",
   "courses": [
     {
       "id": "175",
@@ -96,7 +96,7 @@
       "courseId": "175",
       "screenshotUrl": "screenshots/175_PhysicsWOOT_1_wave_on_string.png",
       "dateCreated": "2026-06-18T13:48:38-04:00",
-      "dateModified": "2026-07-17T02:15:17-04:00"
+      "dateModified": "2026-12-21T05:55:01-08:00"
     },
     {
       "url": "190_FMA_Problem_Series/rotatingring.html",
@@ -156,7 +156,7 @@
       "courseId": "268",
       "screenshotUrl": "screenshots/268_Introduction_to_Physics_hookes_law.png",
       "dateCreated": "2026-06-14T11:11:54-04:00",
-      "dateModified": "2026-07-17T02:15:18-04:00"
+      "dateModified": "2026-12-21T06:03:41-08:00"
     },
     {
       "url": "268_Introduction_to_Physics/newton_cannon.html",
@@ -186,7 +186,7 @@
       "courseId": "268",
       "screenshotUrl": "screenshots/268_Introduction_to_Physics_spring_stretch.png",
       "dateCreated": "2026-06-14T11:11:54-04:00",
-      "dateModified": "2026-07-17T02:15:18-04:00"
+      "dateModified": "2026-12-21T06:10:57-08:00"
     },
     {
       "url": "268_Introduction_to_Physics/spring_stretch_zoom.html",
@@ -286,7 +286,7 @@
       "courseId": "303",
       "screenshotUrl": "screenshots/303_Academy_Intro_Mechanics_vector_addition.png",
       "dateCreated": "2026-06-18T13:53:13-04:00",
-      "dateModified": "2026-07-17T02:15:18-04:00"
+      "dateModified": "2026-12-21T06:00:03-08:00"
     },
     {
       "url": "405_Physics_1_Mechanics/collision_1d.html",
@@ -296,7 +296,7 @@
       "courseId": "405",
       "screenshotUrl": "screenshots/405_Physics_1_Mechanics_collision_1d.png",
       "dateCreated": "2026-06-18T13:48:32-04:00",
-      "dateModified": "2026-07-17T02:15:18-04:00"
+      "dateModified": "2026-12-21T06:14:04-08:00"
     },
     {
       "url": "405_Physics_1_Mechanics/energy_skate_park.html",
@@ -306,7 +306,7 @@
       "courseId": "405",
       "screenshotUrl": "screenshots/405_Physics_1_Mechanics_energy_skate_park.png",
       "dateCreated": "2026-06-18T13:48:32-04:00",
-      "dateModified": "2026-07-17T02:15:18-04:00"
+      "dateModified": "2026-12-21T05:56:25-08:00"
     },
     {
       "url": "405_Physics_1_Mechanics/gas_box.html",
@@ -386,7 +386,7 @@
       "courseId": "443",
       "screenshotUrl": "screenshots/443_Academy_Science_3_forces_basics.png",
       "dateCreated": "2026-06-18T13:53:33-04:00",
-      "dateModified": "2026-07-17T02:15:20-04:00"
+      "dateModified": "2026-12-21T05:58:26-08:00"
     },
     {
       "url": "443_Academy_Science_3/natural_selection.html",
@@ -396,7 +396,7 @@
       "courseId": "443",
       "screenshotUrl": "screenshots/443_Academy_Science_3_natural_selection.png",
       "dateCreated": "2026-06-18T13:53:33-04:00",
-      "dateModified": "2026-07-17T02:15:20-04:00"
+      "dateModified": "2026-12-21T06:21:55-08:00"
     },
     {
       "url": "539_Middle_School_Physics_1/Light/color-mixer.html",
@@ -1706,7 +1706,7 @@
       "courseId": "540",
       "screenshotUrl": null,
       "dateCreated": "2026-12-16T12:56:17-05:00",
-      "dateModified": "2026-12-20T17:46:34-08:00"
+      "dateModified": "2026-12-21T05:48:43-08:00"
     },
     {
       "url": "540_Middle_School_Physics_2/position_time_fit.html",
@@ -1796,7 +1796,7 @@
       "courseId": "541",
       "screenshotUrl": "screenshots/541_Academy_Summer_STEM_3_4_density_sim.png",
       "dateCreated": "2026-06-18T13:53:43-04:00",
-      "dateModified": "2026-07-17T02:15:20-04:00"
+      "dateModified": "2026-12-21T06:11:42-08:00"
     },
     {
       "url": "544_Middle_School_Science_Contests/mirror_optics.html",
