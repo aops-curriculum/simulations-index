@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T18:48:52.869Z",
+  "generatedAt": "2026-12-31T14:22:20.643Z",
   "courses": [
     {
       "id": "175",
@@ -1584,7 +1584,7 @@
       "title": "Blackout on Coil Island",
       "description": "Students walk around Coil Island and fix ten fuse boxes by finding the equivalent resistance of series and parallel resistors, or the missing resistor using R = V/I. It practices Ohm's law and circuit rules.",
       "courseId": "540",
-      "screenshotUrl": null,
+      "screenshotUrl": "screenshots/540_Middle_School_Physics_2_coil_island.png",
       "dateCreated": "2026-12-17T08:47:40-05:00",
       "dateModified": "2026-12-17T14:04:28-05:00"
     },
@@ -1594,7 +1594,7 @@
       "title": "Equivalent Resistance",
       "description": "Simulates a resistor network whose equivalent resistance students can check by building series and parallel combinations, then comparing the measured current and voltage against the calculated value. It shows how adding resistors in series raises total resistance while adding them in parallel lowers it.",
       "courseId": "540",
-      "screenshotUrl": null,
+      "screenshotUrl": "screenshots/540_Middle_School_Physics_2_equivalent_resistance_levels.png",
       "dateCreated": "2026-12-17T08:47:40-05:00",
       "dateModified": "2026-12-17T08:57:00-05:00"
     },
@@ -1614,7 +1614,7 @@
       "title": "Forces inside a shell",
       "description": "Drag an object inside a spherical shell and watch the pulls from two opposite cone-shaped patches stay equal and opposite, so the net force is zero inside.",
       "courseId": "540",
-      "screenshotUrl": null,
+      "screenshotUrl": "screenshots/540_Middle_School_Physics_2_forces_in_hollow_shell.png",
       "dateCreated": "2026-11-22T19:35:46-08:00",
       "dateModified": "2026-12-17T10:44:37-08:00"
     },
@@ -1644,7 +1644,7 @@
       "title": "Ballistic gravimeter",
       "description": "A vacuum-chamber ballistic gravimeter where a laser interferometer tracks a falling object, and students use its position data to calculate the local value of g.",
       "courseId": "540",
-      "screenshotUrl": null,
+      "screenshotUrl": "screenshots/540_Middle_School_Physics_2_gravimeter2.png",
       "dateCreated": "2026-11-16T10:18:43-08:00",
       "dateModified": "2026-11-16T10:18:43-08:00"
     },
@@ -1654,7 +1654,7 @@
       "title": "Gravimeter Drop: Position vs. Time Fit",
       "description": "Slide the value of g until the parabolic position-vs-time curve of a falling object matches the data, showing that free-fall distance grows with t² and that g sets how sharply the curve bends.",
       "courseId": "540",
-      "screenshotUrl": null,
+      "screenshotUrl": "screenshots/540_Middle_School_Physics_2_gravimeter_fit.png",
       "dateCreated": "2026-11-16T10:55:30-08:00",
       "dateModified": "2026-11-16T10:55:30-08:00"
     },
@@ -1694,7 +1694,7 @@
       "title": "The Mystery Box",
       "description": "Students connect a battery, a bulb and wires to the two leads of a sealed box, then reason from the bulb's behavior to work out what circuit is hidden inside.",
       "courseId": "540",
-      "screenshotUrl": null,
+      "screenshotUrl": "screenshots/540_Middle_School_Physics_2_mystery_box.png",
       "dateCreated": "2026-11-18T14:01:52-05:00",
       "dateModified": "2026-11-19T15:23:19-05:00"
     },
@@ -1704,7 +1704,7 @@
       "title": "Current and Voltage",
       "description": "Wire batteries, an analog ammeter, and a resistor in series, record voltage and current in a table, then plot current against voltage to see Ohm's law as a straight line.",
       "courseId": "540",
-      "screenshotUrl": null,
+      "screenshotUrl": "screenshots/540_Middle_School_Physics_2_ohms_law.png",
       "dateCreated": "2026-12-16T12:56:17-05:00",
       "dateModified": "2026-12-21T05:48:43-08:00"
     },
@@ -1744,7 +1744,7 @@
       "title": "Spring Forces",
       "description": "Drag masses on a spring and watch the restoring force grow with stretch, then compare how stiffer springs change that force.",
       "courseId": "540",
-      "screenshotUrl": null,
+      "screenshotUrl": "screenshots/540_Middle_School_Physics_2_spring_force_sim.png",
       "dateCreated": "2026-12-14T12:15:07-08:00",
       "dateModified": "2026-12-14T12:15:07-08:00"
     },
@@ -1774,7 +1774,7 @@
       "title": "Jolly balance: lead sphere",
       "description": "A Jolly balance starts level with 31 mg on the upper right pan, then a large lead sphere under the lower left pan tugs it out of balance. Students find the extra 0.6 mg needed to restore equilibrium.",
       "courseId": "540",
-      "screenshotUrl": null,
+      "screenshotUrl": "screenshots/540_Middle_School_Physics_2_von-jolly-balance-part2.png",
       "dateCreated": "2026-11-16T11:46:01-08:00",
       "dateModified": "2026-11-16T11:46:01-08:00"
     },
@@ -1784,7 +1784,7 @@
       "title": "Jolly balance",
       "description": "Hang masses on a Jolly balance, a brass spring scale, and watch the spring stretch more with each added weight. Students learn how the scale reading relates to the force on the spring.",
       "courseId": "540",
-      "screenshotUrl": null,
+      "screenshotUrl": "screenshots/540_Middle_School_Physics_2_von-jolly-big-balance.png",
       "dateCreated": "2026-11-16T11:46:01-08:00",
       "dateModified": "2026-11-16T11:46:01-08:00"
     },
@@ -1824,7 +1824,7 @@
       "title": "Glacier Race",
       "description": "Race a glacier down a valley through a yearly game of snowfall, packing into ice, downhill flow, and summer melt. Students see how climate and the ice balance decide whether a glacier reaches the sea.",
       "courseId": "544",
-      "screenshotUrl": null,
+      "screenshotUrl": "screenshots/544_Middle_School_Science_Contests_08_Dynamic_Planet_glacier_race.png",
       "dateCreated": "2026-12-09T15:57:11-05:00",
       "dateModified": "2026-12-11T00:38:35-05:00"
     },
@@ -1834,7 +1834,7 @@
       "title": "Glacier Race (MSSC Day 8): review and draft revision",
       "description": "Students play a simplified Glacier Race game, moving glaciers by flow and melt each round, to see how ice flow and melting shape the land. It is a draft for reviewing the original, more complex rules.",
       "courseId": "544",
-      "screenshotUrl": null,
+      "screenshotUrl": "screenshots/544_Middle_School_Science_Contests_08_Dynamic_Planet_glacier_race_review_index.png",
       "dateCreated": "2026-12-10T16:03:38-05:00",
       "dateModified": "2026-12-11T00:38:35-05:00"
     }

@@ -20,8 +20,8 @@ a ⧉ button to copy that URL.
 
 ```
 cd github-aops
-npm run generate-index     # rebuild index.html + simulations.json (AI descriptions + screenshots)
-npm run deploy             # rebuild, then commit & push this repo to GitHub Pages
+node scripts/generate-index.js   # rebuild index.html + simulations.json (AI descriptions + screenshots)
+node scripts/deploy-index.js     # commit & push this repo to GitHub Pages
 ```
 
 ### AI descriptions use the Claude subscription, not the API
@@ -32,5 +32,7 @@ which bills against the Claude **subscription**. No Anthropic API key is used an
 ### Auto-update
 
 `github-aops/scripts/watcher.js` (Windows Task Scheduler: "AoPS Sim Index Watcher") watches
-all `###_*` course folders and rebuilds the **local** index automatically as sims are added,
-edited, or deleted. Publishing to GitHub Pages is done with `npm run deploy`.
+all `###_*` course folders, rebuilds the index as sims are added, edited, deleted or
+committed, and publishes it to GitHub Pages. Its log is `scripts/watcher.log`. Register the
+task with `scripts/setup-watcher-task.ps1`. Screenshots need Playwright: run `npm install` in
+`github-aops/scripts`.
